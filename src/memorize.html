@@ -1,0 +1,109 @@
+<header class="sec">
+  <h1 style="font-size:clamp(1.6rem,1.2rem+2.4vw,2.6rem);margin-bottom:.3em">{{I brain icolor-c}} 速记中心</h1>
+  <p class="lead" style="font-size:1rem">闪卡、小测验和一页可打印摘要。进度只在这台设备的浏览器里。问92–95的填空文字来自语料，其余卡片是作者编写的大意。</p>
+  <div class="chips no-print"><a class="chip gold" href="#h-cards">闪卡</a><a class="chip grace" href="#h-quiz">测验</a><a class="chip water" href="#h-spaced">间隔复习</a><a class="chip creed" href="#h-creedquiz">信经测验</a><a class="chip rose" href="#h-print">打印摘要</a></div>
+</header>
+<section class="sec no-print" id="s-cards">
+  <h2 id="h-cards"><span class="num">1</span>闪卡</h2>
+  <p>点击卡片翻面；点填空显示答案；然后选“记得”“模糊”或“忘了”。</p>
+  <div class="ctrl" role="group" aria-label="选择卡组">
+    <button class="hbtn" data-deck="heads" aria-pressed="true" type="button">三个要点</button>
+    <button class="hbtn" data-deck="texts" aria-pressed="false" type="button">经文大意</button>
+    <button class="hbtn" data-deck="concepts" aria-pressed="false" type="button">概念</button>
+    <button class="hbtn" data-deck="hc34" aria-pressed="false" type="button">问92–95填空</button>
+    <button class="hbtn" data-deck="creed" aria-pressed="false" type="button">信经下一句</button>
+    <button class="hbtn" data-deck="all" aria-pressed="false" type="button">全部</button>
+  </div>
+  <div class="bar" aria-hidden="true"><i id="fc-bar"></i></div>
+  <p class="muted small" id="fc-stat" style="font-family:var(--sans);text-align:center"></p>
+  <div class="fc" id="fc" tabindex="0" role="button" aria-label="闪卡，点击翻面"><div class="fc-in">
+    <div class="fc-face fc-front"><span class="k" id="fc-k"></span><div class="q" id="fc-q"></div><span class="muted small" id="fc-box" style="font-family:var(--sans)"></span></div>
+    <div class="fc-face fc-back"><span class="k">答案</span><div id="fc-a"></div></div>
+  </div></div>
+  <div class="ctrl"><button class="btn sm line" data-grade="bad" type="button">✗ 忘了</button><button class="btn sm line" data-grade="hard" type="button">△ 模糊</button><button class="btn sm" data-grade="good" type="button">✓ 记得</button><button class="btn sm line" id="fc-skip" type="button">跳过</button><button class="btn sm line" id="fc-reset" type="button">重置进度</button></div>
+</section>
+<section class="sec no-print" id="s-quiz">
+  <h2 id="h-quiz"><span class="num">2</span>讲章小测验</h2>
+  <div class="card quiz" id="quiz-ser"><div class="q-text"></div><div class="q-opts"></div><div class="q-fb" role="status"></div><div class="ctrl"><span class="q-score"></span><button class="btn sm q-next" type="button" hidden>下一题</button></div></div>
+</section>
+<section class="sec no-print" id="s-creedquiz">
+  <h2 id="h-creedquiz"><span class="num">3</span>信经测验</h2>
+  <div class="card quiz" id="quiz-creed">
+    <div class="ctrl" style="justify-content:flex-start"><select aria-label="选择信经"><option value="apostles">使徒信经</option><option value="nicene">尼西亚信经</option><option value="athanasian">亚他那修信经</option></select>
+    <span class="seg" role="group" aria-label="题型"><button type="button" data-kind="next" aria-pressed="true">下一句</button><button type="button" data-kind="order" aria-pressed="false">排顺序</button></span></div>
+    <div class="q-text"></div><div class="q-opts"></div><div class="q-fb" role="status"></div><div class="ctrl"><span class="q-score"></span><button class="btn sm q-next" type="button" hidden>下一题</button></div>
+  </div>
+</section>
+<section class="sec" id="s-cloze">
+  <h2 id="h-cloze"><span class="num">4</span>十四道填空</h2>
+  <p>作者编写，不是信条原句。点开看答案。</p>
+  <ol>
+    <li>十诫的序言先说神是______，又说神做了______。<details class="dq"><summary>答案</summary><div class="dq-body"><p>耶和华你的神；领你脱离为奴之家。</p></div></details></li>
+    <li>第93问：第一部分对______，第二部分对______。<details class="dq"><summary>答案</summary><div class="dq-body"><p>神；邻舍。</p></div></details></li>
+    <li>第94问的积极面：正确地______神，唯独______祂，以谦卑和______的心顺服祂。<details class="dq"><summary>答案</summary><div class="dq-body"><p>认识；信靠；忍耐。</p></div></details></li>
+    <li>第95问：偶像是人所______的或所______的。<details class="dq"><summary>答案</summary><div class="dq-body"><p>拥有；臆造。</p></div></details></li>
+    <li>第95问的关键区分：“不信靠”和“不______信靠”。<details class="dq"><summary>答案</summary><div class="dq-body"><p>单。</p></div></details></li>
+    <li>百姓造牛犊，是因为摩西______不下山。<details class="dq"><summary>答案</summary><div class="dq-body"><p>迟延。</p></div></details></li>
+    <li>亚伦宣告：明日要向______守节。这是______主义。<details class="dq"><summary>答案</summary><div class="dq-body"><p>耶和华；混合。</p></div></details></li>
+    <li>诗篇106篇：把荣耀的神换为______之牛的像。<details class="dq"><summary>答案</summary><div class="dq-body"><p>吃草。</p></div></details></li>
+    <li>神说“你的百姓”，摩西回答“______的百姓”。<details class="dq"><summary>答案</summary><div class="dq-body"><p>你（神）。</p></div></details></li>
+    <li>摩西说“______可以为你们赎罪”。<details class="dq"><summary>答案</summary><div class="dq-body"><p>或者。</p></div></details></li>
+    <li>摩西愿意从神的______上被涂抹。<details class="dq"><summary>答案</summary><div class="dq-body"><p>册。</p></div></details></li>
+    <li>基督为我们成了______（加3:13大意）。<details class="dq"><summary>答案</summary><div class="dq-body"><p>咒诅。</p></div></details></li>
+    <li>利未人“分别为圣”的字面意思是“______你们的手”。<details class="dq"><summary>答案</summary><div class="dq-body"><p>充满。</p></div></details></li>
+    <li>32章的金子铸成______，35章的金子做成______。<details class="dq"><summary>答案</summary><div class="dq-body"><p>牛犊；会幕。</p></div></details></li>
+  </ol>
+</section>
+<section class="sec" id="s-sum15">
+  <h2 id="h-sum15"><span class="num">5</span>十五条总结</h2>
+  <ol>
+    <li>十诫在感恩部分：律法是被救之人的回应，不是得救的阶梯。</li>
+    <li>序言是福音：先有“我救了你”，才有“不可有别神”。</li>
+    <li>第一诫关乎“谁”；第二诫关乎“怎样”，留作语境。</li>
+    <li>偶像从不安中长出：等待是信心的考场。</li>
+    <li>偶像要控制：“为我们”“在前面”。</li>
+    <li>偶像用的是神的恩赐：埃及的金子本是神的礼物。</li>
+    <li>最危险的偶像披着真名：“向耶和华守节”。</li>
+    <li>偶像夺取神的荣耀，把荣耀换成吃草之牛。</li>
+    <li>神的忌邪是立约之爱，不是小气。</li>
+    <li>罪有真实的后果：法版摔碎、偶像磨粉、审判与灾殃。</li>
+    <li>中保站在破口：忿怒真实，心意是藉中保施怜悯。</li>
+    <li>摩西的极限指向基督：“或者”与“成了”。</li>
+    <li>盟约靠神的信实重立：34章的名与新法版。</li>
+    <li>荣耀的反转：人造的荣耀被磨粉；神的荣耀使人变成基督的形像。</li>
+    <li>感恩的标记：甘心乐意的奉献，单单属于神的生活。</li>
+  </ol>
+</section>
+<section class="sec no-print" id="s-spaced">
+  <h2 id="h-spaced"><span class="num">6</span>七天复习</h2>
+  <p>供自己采用，不是已经设好的提醒。</p>
+  <div class="tbl-wrap min2 rv"><table>
+   <thead><tr><th>时间</th><th>内容</th></tr></thead><tbody>
+   <tr><td>第1天</td><td>读出32:1–14，背“造、夺、领”。</td></tr>
+   <tr><td>第2天</td><td>读第94–95问原文，圈出要躲开的与应当行的。</td></tr>
+   <tr><td>第3天</td><td>读出32:15–35，对照诗106:19–23的大意。</td></tr>
+   <tr><td>第4天</td><td>读出33–34，默想神宣告自己的名（34:6–7大意）。</td></tr>
+   <tr><td>第5天</td><td>读来3:1–6与加3:10–14的大意，写下摩西与基督的三个对比。</td></tr>
+   <tr><td>第6天</td><td>读出35:20–29的大意，检查自己的“金子”。</td></tr>
+   <tr><td>主日前</td><td>用上面十四道填空自测一遍。</td></tr>
+  </tbody></table></div>
+</section>
+<section class="sec" id="s-print">
+  <h2 id="h-print" class="no-print"><span class="num">7</span>一页可打印摘要</h2>
+  <p class="no-print"><button class="btn" type="button" data-print>{{I print}} 打印 / 存为 PDF</button></p>
+  <div class="print-sheet">
+    <h3>单单属于祂 · 出32 · 主日34</h3>
+    <p><b>一句</b>：那位把我们从为奴之家救赎出来的神，不容我们在祂以外另有依靠。不安的心会制造偶像，偶像会夺去神的荣耀；真中保把罪人领回，使我们在感恩中单单属于祂。</p>
+    <table><thead><tr><th>要点</th><th>一个词</th><th>钩子</th></tr></thead><tbody>
+      <tr><td>不安的心制造偶像</td><td>造</td><td>出32:1–6大意</td></tr>
+      <tr><td>偶像夺取神的荣耀</td><td>夺</td><td>出32:4、19–20大意</td></tr>
+      <tr><td>中保领罪人归向神</td><td>领</td><td>出32:30–33大意</td></tr>
+    </tbody></table>
+    <p><b>口诀</b>：心慌就造，偶像就夺，中保来领。利未人的刀不是今天的模式。三千与三千只作默想。</p>
+    {{SENT HC 95 answer | 拜偶像就是信靠所拥有的或所臆造的}}
+    <p class="muted small">框内引文来自 ccifellowship.org 语料。经文请对照圣经。威斯敏斯特标准不在本页逐字引用。</p>
+  </div>
+</section>
+{{DATA creeds}}
+{{DATA hc34}}
+<script type="application/json" id="cards-data">{"heads":[{"tag":"口诀","q":"三个字？","a":"造、夺、领。心慌就造，偶像就夺，中保来领。"},{"tag":"造","q":"第一点？","a":"不安的心制造偶像。出32:1–6大意。等不及，就为自己造神。"},{"tag":"夺","q":"第二点？","a":"偶像夺取神的荣耀。拯救的句子被套在牛犊身上。"},{"tag":"领","q":"第三点？","a":"中保领罪人归向神。摩西愿意被涂抹，基督真的担当咒诅。"},{"tag":"一句","q":"一句话？","a":"救赎我们的神不容我们在祂以外另有依靠。真中保把罪人领回，使我们单单属于祂。"},{"tag":"护栏","q":"利未人的刀？","a":"神权以色列的特殊审判，不是今天教会或个人的模式。"}],"texts":[{"q":"出32:1–6 大意？","a":"百姓因摩西耽延，要亚伦造神像。金牛铸成。他们把领出埃及的功劳归给它，并守节。"},{"q":"出32:7–14 大意？","a":"神要以毁灭对待这民，并从摩西另立大国。摩西求神记念自己的名与列祖的应许。灭族被收回。"},{"q":"出32:15–24 大意？","a":"摩西摔碎法版，毁掉牛犊。亚伦说金子进了火，牛就自己出来了。"},{"q":"出32:25–35 大意？","a":"利未人受命，约三千人倒下。摩西愿被涂名。神说犯罪的才被涂去。随后有瘟疫。"},{"q":"王上12 大意？","a":"耶罗波安怕百姓上耶路撒冷，在但与伯特利设牛犊，话与西奈的牛犊相呼应。"},{"q":"提前2:5 大意？","a":"神与人之间只有一位中保，是降世为人的基督耶稣。"}],"concepts":[{"q":"主日34问哪一条诫？","a":"第一条：信靠谁、属于谁。形像与敬拜方式是主日35。出32两样都犯了，今天讲前一样。"},{"q":"问95怎样定义拜偶像？","a":"把信靠交给自己拥有的或造出来的，用来代替真神，或摆在他旁边。原文在填空卡里。"},{"q":"“转意”怎样听？","a":"眼前的灭绝被收回，这是真的。这不是说神的永恒计划像人一样反复。罪仍被追讨。"},{"q":"摩西为什么还不够？","a":"他爱到愿意自己被涂去。神拒绝用他来替换罪人。担当与领回，留待基督。"},{"q":"教会能效法利未人拔刀吗？","a":"不能。那是叙事里的盟约审判。教会的路是圣言、悔改与基督，不是私刑。"},{"q":"威斯敏斯特在本站怎样出现？","a":"只在讲章和专题页作标明为概述的信条第二十一章与小要理第45–48问。"}],"quiz":[{"q":"本讲对应哪一主日？","opts":["主日32","主日33","主日34","主日35"],"a":2,"why":"主日34是问92–95。主日35讲形像，只作语境。"},{"q":"口诀三个字？","opts":["开、关、回","造、夺、领","信、望、爱","罪、恩、律"],"a":1,"why":"心慌就造，偶像就夺，中保来领。"},{"q":"百姓造牛犊的起因？","opts":["摩西迟延","法老追来","会幕已经立起","约书亚先提议"],"a":0,"why":"出32:1大意：摩西迟迟不下山。"},{"q":"摩西愿被涂名，神怎样回答？","opts":["接受这交换","谁犯罪就涂谁","两人都留下","从此不再记念"],"a":1,"why":"32:33大意。一个罪人不能替另一个罪人。"},{"q":"三千与五旬节的三千？","opts":["经文写明是暗码","只作默想性的呼应","必须当作预言","数字完全无关所以不可想"],"a":1,"why":"新约没有明说这是刻意对照。"},{"q":"利未人的刀今天？","opts":["教会可以效法","不是今天的模式","只用于小组","政府也不可以管"],"a":1,"why":"那是神权以色列的特殊审判。"},{"q":"牛犊的身份？","opts":["已经定论是阿匹斯","三种看法并列，不下定论","只是装饰","经文说它与耶和华无关"],"a":1,"why":"外邦神、耶和华的形像、隐形神的台座，讲章并列。"},{"q":"出埃及年代？","opts":["定于前1446","定于前1260","约前15或13世纪，两说并列","经文写了公元年"],"a":2,"why":"讲台不说死某一年。"}]}</script>
